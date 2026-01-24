@@ -1,0 +1,16 @@
+.layout {
+  min-height: 100vh;
+  background-color: #fafafa;
+}
+
+.main-content {
+  max-width: 975px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+@media (max-width: 640px) {
+  .main-content {
+    padding: 20px 12px;
+  }
+}

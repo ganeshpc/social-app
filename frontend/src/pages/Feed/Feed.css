@@ -1,0 +1,133 @@
+.feed-container {
+  max-width: 614px;
+  margin: 0 auto;
+}
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.feed-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #262626;
+  margin: 0;
+}
+
+.feed-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.feed-actions .btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.requests-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #262626;
+  transition: all 0.2s;
+}
+
+.requests-toggle:hover {
+  background-color: #fafafa;
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.requests-count {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 10px;
+  min-width: 18px;
+  text-align: center;
+}
+
+.posts-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.empty-feed {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-feed h2 {
+  font-size: 20px;
+  color: #262626;
+  margin: 0 0 8px;
+}
+
+.empty-feed p {
+  color: #8e8e8e;
+  margin: 0 0 24px;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.empty-feed-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.empty-feed-hint {
+  font-size: 13px;
+  color: #8e8e8e;
+  background-color: #fafafa;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.loading-more {
+  padding: 20px 0;
+}
+
+.end-of-feed {
+  text-align: center;
+  padding: 40px 20px;
+  color: #8e8e8e;
+}
+
+.end-of-feed p {
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .feed-header h1 {
+    font-size: 20px;
+  }
+  
+  .feed-header .btn span {
+    display: none;
+  }
+}
